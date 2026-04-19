@@ -200,7 +200,7 @@ function FullReport({ data }: { data: StoredReport }) {
           <h3 className="text-2xl font-bold mb-5 tracking-tight">{report.diagnosis_title}</h3>
 
           {report.diagnosis_prose.split('\n\n').map((para, i) => (
-            <Paragraph key={i} index={i} hasQuote={hasUsableQuote} quote={payload.real_reason}>
+            <Paragraph key={i} index={i} hasQuote={Boolean(hasUsableQuote)} quote={payload.real_reason}>
               {para}
             </Paragraph>
           ))}
